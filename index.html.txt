@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Shop</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>MyShop</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Cart</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Welcome to MyShop</h2>
+    <p>Best products at affordable prices</p>
+    <button>Shop Now</button>
+  </section>
+
+  <!-- Product Section -->
+  <section class="products">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Product">
+      <h3>Product 1</h3>
+      <p>$49</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Product">
+      <h3>Product 2</h3>
+      <p>$69</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Product">
+      <h3>Product 3</h3>
+      <p>$99</p>
+      <button>Add to Cart</button>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 MyShop. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
